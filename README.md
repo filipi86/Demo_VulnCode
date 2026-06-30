@@ -9,7 +9,7 @@
 This repository serves as a **testing playground** to validate the detection coverage of Drogonsec (SAST CLI) across multiple languages, simulating real-world vulnerabilities classified under the OWASP Top 10 and CWE.
 
 Ideal for:
-- Conference demos (Black Hat Arsenal, SecTOR, BSides)
+- Conference demos
 - Regression testing of detection rules
 - Testing the AI remediation feature (`--remediate`)
 
