@@ -1,0 +1,14 @@
+{
+  "name": "drogonsec-vulndemo-node",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable Node.js app for Drogonsec SAST demo/testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql": "^2.18.1",
+    "xml2js": "^0.6.2"
+  }
+}
